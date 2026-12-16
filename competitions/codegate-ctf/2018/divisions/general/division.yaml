@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: general
+name: General
+original_name: General Division
+competition_id: codegate-ctf
+edition_year: 2018
+description: Open team division for everyone not eligible for the Junior or University divisions.
+verification: verified
+notes: null

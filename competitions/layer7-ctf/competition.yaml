@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: layer7-ctf
+name: Layer7
+country: KR
+organizer:
+  name: Layer7 CTF
+  website: null
+website: http://ctf.layer7.kr/
+description: Layer7 is a capture-the-flag competition organised by Layer7 CTF. The archive contains 2 edition(s), from 2019 to 2020.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/368/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 895
+  url: https://ctftime.org/event/895/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1179
+  url: https://ctftime.org/event/1179/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Layer7
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

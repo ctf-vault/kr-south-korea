@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: hackers-playground-ctf
+name: Hacker's Playground
+country: KR
+organizer:
+  name: Samsung Research Security Team
+  website: null
+website: https://playground.sstf.site/
+description: Hacker's Playground is a capture-the-flag competition organised by Samsung Research Security Team. The archive contains 3 edition(s), from 2020 to 2023.
+metadata:
+  established_year: 2020
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/498/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1107
+  url: https://ctftime.org/event/1107/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1396
+  url: https://ctftime.org/event/1396/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2047
+  url: https://ctftime.org/event/2047/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackersPlayground
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

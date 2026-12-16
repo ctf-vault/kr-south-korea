@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: junior
+name: Junior
+original_name: Junior Division
+competition_id: codegate-ctf
+edition_year: 2026
+description: Individual division for participants born within the published age limit.
+verification: verified
+notes: null

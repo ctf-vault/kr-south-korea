@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: codegate-ctf
+edition_year: 2019
+division_id: university
+name: Qualifiers
+original_name: 2019 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2019-01-26'
+  end: '2019-01-27'
+statistics:
+  challenge_count: 3
+  participant_count: 134
+references:
+- title: CTFtime event 719
+  url: https://ctftime.org/event/719/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2019/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: Shared round; a copy is stored under each division and statistics are edition-wide.

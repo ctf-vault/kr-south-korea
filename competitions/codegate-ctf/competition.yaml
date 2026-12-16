@@ -1,0 +1,54 @@
+schema_version: '1.0'
+id: codegate-ctf
+name: Codegate
+country: KR
+organizer:
+  name: CODEGATE
+  website: null
+website: http://ctf.codegate.org/
+description: Codegate is a capture-the-flag competition organised by CODEGATE. The archive contains 7 edition(s), from 2018 to 2026.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/3/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 542
+  url: https://ctftime.org/event/542/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 719
+  url: https://ctftime.org/event/719/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1538
+  url: https://ctftime.org/event/1538/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2006
+  url: https://ctftime.org/event/2006/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2346
+  url: https://ctftime.org/event/2346/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2706
+  url: https://ctftime.org/event/2706/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3131
+  url: https://ctftime.org/event/3131/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

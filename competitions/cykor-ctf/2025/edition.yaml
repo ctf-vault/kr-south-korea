@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: cykor-ctf-2025
+competition_id: cykor-ctf
+year: 2025
+name: CyKor 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-12-06'
+  end: '2025-12-07'
+statistics:
+  participant_count: 37
+  challenge_count: null
+references:
+- title: CTFtime event 3028
+  url: https://ctftime.org/event/3028/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CyKor/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
