@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: codegate-ctf-2018
+competition_id: codegate-ctf
+year: 2018
+name: Codegate 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-02-03'
+  end: '2018-02-04'
+statistics:
+  participant_count: 98
+  challenge_count: null
+references:
+- title: CTFtime event 542
+  url: https://ctftime.org/event/542/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2018/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

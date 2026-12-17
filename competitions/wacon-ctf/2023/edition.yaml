@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: wacon-ctf-2023
+competition_id: wacon-ctf
+year: 2023
+name: WACON 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-09-02'
+  end: '2023-09-03'
+statistics:
+  participant_count: 12
+  challenge_count: null
+references:
+- title: CTFtime event 2076
+  url: https://ctftime.org/event/2076/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WACON/2023/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

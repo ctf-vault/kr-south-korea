@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: hayyim-ctf
+name: Hayyim
+country: KR
+organizer:
+  name: Hayyim Security
+  website: null
+website: http://ctf.hayyimsecurity.com/
+description: Hayyim is a capture-the-flag competition organised by Hayyim Security. The archive contains 1 edition(s), from 2022 to 2022.
+metadata:
+  established_year: 2022
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/725/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1553
+  url: https://ctftime.org/event/1553/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Hayyim
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

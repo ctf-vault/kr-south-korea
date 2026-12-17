@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: codegate-ctf-2025
+competition_id: codegate-ctf
+year: 2025
+name: Codegate 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-29'
+  end: '2025-03-29'
+statistics:
+  participant_count: 32
+  challenge_count: null
+references:
+- title: CTFtime event 2706
+  url: https://ctftime.org/event/2706/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Codegate/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

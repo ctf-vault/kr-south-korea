@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dreamhack-invitational-ctf-2025
+competition_id: dreamhack-invitational-ctf
+year: 2025
+name: DreamhackInvitational 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-02-08'
+  end: '2025-02-09'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2627
+  url: https://ctftime.org/event/2627/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DreamhackInvitational/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

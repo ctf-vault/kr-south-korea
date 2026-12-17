@@ -1,0 +1,26 @@
+schema_version: '1.0'
+id: escape-ctf
+name: ESCAPE
+country: KR
+organizer:
+  name: CYB3R_T3N4CI0US
+  website: null
+website: https://ctf.t3n4ci0us.kr/
+description: ESCAPE is a capture-the-flag competition organised by CYB3R_T3N4CI0US. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime event 2022
+  url: https://ctftime.org/event/2022/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ESCAPE
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: t3n4ci0us-ctf-2022
+competition_id: t3n4ci0us-ctf
+year: 2022
+name: T3N4CI0US 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-03-23'
+  end: '2022-03-25'
+statistics:
+  participant_count: 56
+  challenge_count: null
+references:
+- title: CTFtime event 1575
+  url: https://ctftime.org/event/1575/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/T3N4CI0US/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

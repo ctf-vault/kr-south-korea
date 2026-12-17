@@ -1,0 +1,9 @@
+schema_version: '1.0'
+id: general
+name: General
+original_name: General Division
+competition_id: codegate-ctf
+edition_year: 2026
+description: Team division for everyone not eligible for the Junior division.
+verification: verified
+notes: null
