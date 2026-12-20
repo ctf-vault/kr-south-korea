@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: codegate-ctf
+edition_year: 2012
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Codegate CTF Finals 2012
+  url: https://ctftime.org/event/18
+  type: third_party_archive
+  accessed: '2026-12-19'
+- title: Codegate CTF Preliminary 2012
+  url: https://ctftime.org/event/9
+  type: third_party_archive
+  accessed: '2026-12-19'
+verification: corroborated
+notes: Placeholder round for an indexed edition with no archived challenge materials.

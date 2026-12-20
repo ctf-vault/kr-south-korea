@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: codegate-ctf-2016
+competition_id: codegate-ctf
+year: 2016
+name: Codegate 2016
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Codegate CTF 2016 Quals
+  url: https://ctftime.org/event/299
+  type: third_party_archive
+  accessed: '2026-12-19'
+- title: Codegate CTF Finals 2016
+  url: https://ctftime.org/event/317
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

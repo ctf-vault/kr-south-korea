@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: hackers-playground-ctf-2022
+competition_id: hackers-playground-ctf
+year: 2022
+name: Hacker's Playground 2022
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Hacker's Playground 2022
+  url: https://ctftime.org/event/1715
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

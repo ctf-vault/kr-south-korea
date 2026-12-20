@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: codegate-ctf
+edition_year: 2020
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: null
+description: null
+dates:
+  start: null
+  end: null
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: Codegate CTF 2020 Finals
+  url: https://ctftime.org/event/996
+  type: third_party_archive
+  accessed: '2026-12-19'
+- title: Codegate CTF 2020 Preliminary
+  url: https://ctftime.org/event/938
+  type: third_party_archive
+  accessed: '2026-12-19'
+verification: corroborated
+notes: Placeholder round for an indexed edition with no archived challenge materials.

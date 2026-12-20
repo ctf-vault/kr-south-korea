@@ -1,0 +1,25 @@
+schema_version: '1.0'
+id: codegate-ctf-2020
+competition_id: codegate-ctf
+year: 2020
+name: Codegate 2020
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Codegate CTF 2020 Finals
+  url: https://ctftime.org/event/996
+  type: third_party_archive
+  accessed: '2026-12-19'
+- title: Codegate CTF 2020 Preliminary
+  url: https://ctftime.org/event/938
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'
