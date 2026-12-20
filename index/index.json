@@ -3,6 +3,111 @@
     {
       "editions": [
         {
+          "divisions": [],
+          "name": "Codegate 2011",
+          "path": "competitions/codegate-ctf/2011",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2011/rounds/main"
+            }
+          ],
+          "year": 2011
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2012",
+          "path": "competitions/codegate-ctf/2012",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2012/rounds/main"
+            }
+          ],
+          "year": 2012
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2013",
+          "path": "competitions/codegate-ctf/2013",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2013/rounds/main"
+            }
+          ],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2014",
+          "path": "competitions/codegate-ctf/2014",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2014/rounds/main"
+            }
+          ],
+          "year": 2014
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2015",
+          "path": "competitions/codegate-ctf/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2016",
+          "path": "competitions/codegate-ctf/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2017",
+          "path": "competitions/codegate-ctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
           "divisions": [
             {
               "id": "general",
@@ -448,6 +553,21 @@
             }
           ],
           "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "Codegate 2020",
+          "path": "competitions/codegate-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/codegate-ctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
         },
         {
           "divisions": [
@@ -2984,6 +3104,21 @@
             }
           ],
           "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "Hacker's Playground 2022",
+          "path": "competitions/hackers-playground-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/hackers-playground-ctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
         },
         {
           "divisions": [],
